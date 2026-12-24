@@ -1,0 +1,13 @@
+services:
+  vault:
+    build: .
+    ports:
+      - "127.0.0.1:8743:8743"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - OPENAI_API_KEY
+      - OPENAI_MODEL
+      - AFTERBUY_PASSWORD
+      - DEMO
+    restart: unless-stopped

@@ -1,0 +1,6 @@
+Product: Electric kettle
+Store: Sample Home
+Price: 1899
+Date: 2026-11-18
+Return by: 2026-12-02
+Warranty until: 2027-11-18
